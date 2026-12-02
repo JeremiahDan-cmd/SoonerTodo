@@ -18,7 +18,7 @@ export default function App() {
   const [taskText, setTaskText] = useState('');
   const [modalVisible, setModalVisible] = useState(false);
 
-  // Add a new task to the list
+  // Addingg a new task to the list
   const addTask = () => {
     if (taskText.trim() === '') {
       return;
@@ -36,7 +36,7 @@ export default function App() {
     setModalVisible(false);
   };
 
-  // Remove a task from the list
+  // Removing a task from the list
   const deleteTask = (id) => {
     setTasks((currentTasks) =>
       currentTasks.filter((task) => task.id !== id)
